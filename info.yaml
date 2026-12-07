@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        "Five-stage ring oscillator"
+  title:        "Gated five-stage ring oscillator"
   author:       "RevoEDA"
   discord:      ""
-  description:  "A five-stage ring oscillator drawn and checked in RevoEDA."
+  description:  "A five-stage ring oscillator with an enable, drawn and checked in RevoEDA."
   language:     "Analog"
   clock_hz:     0
 
@@ -18,7 +18,7 @@ project:
     - "project.v"
 
 pinout:
-  ui[0]: ""
+  ui[0]: "Enable: high lets the ring run"
   ui[1]: ""
   ui[2]: ""
   ui[3]: ""
@@ -45,7 +45,7 @@ pinout:
   uio[6]: ""
   uio[7]: ""
 
-  ua[0]: "Ring oscillator output"
+  ua[0]: "Ring oscillator output (buffered)"
   ua[1]: ""
   ua[2]: ""
   ua[3]: ""
