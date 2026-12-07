@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        "Gated five-stage ring oscillator"
+  title:        "Gated ring oscillator with a divider"
   author:       "RevoEDA"
   discord:      ""
-  description:  "A five-stage ring oscillator with an enable, drawn and checked in RevoEDA."
+  description:  "A five-stage ring oscillator with an enable and a divide-by-1024 output, drawn and checked in RevoEDA."
   language:     "Analog"
   clock_hz:     0
 
@@ -27,7 +27,7 @@ pinout:
   ui[6]: ""
   ui[7]: ""
 
-  uo[0]: ""
+  uo[0]: "Ring oscillator divided by 1024"
   uo[1]: ""
   uo[2]: ""
   uo[3]: ""
