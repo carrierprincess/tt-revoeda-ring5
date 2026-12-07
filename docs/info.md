@@ -1,20 +1,19 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+Five CMOS inverters in a loop, built from SKY130 1.8 V transistors (NMOS 0.68/0.15 µm,
+PMOS 1.36/0.15 µm). An odd number of inversions has no stable state, so the loop oscillates.
+The output of the last inverter is wired to `ua[0]`.
+
+The oscillator was drawn and compared with its schematic, and the tile was checked against
+the design rules and written out as this project, in [RevoEDA](https://github.com/carrierprincess/revolution-eda).
+It is a test of that flow, not a useful circuit: the output node drives the analog pad
+directly, with no buffer, so the pad's capacitance sets the frequency.
 
 ## How to test
 
-Explain how to use your project
+Power the design and look at `ua[0]` with an oscilloscope. Expect a slow, rounded waveform
+between ground and 1.8 V.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+An oscilloscope.

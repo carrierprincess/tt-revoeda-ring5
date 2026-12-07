@@ -13,17 +13,12 @@ jobs:
         with:
           submodules: recursive
 
-      - name: Read top module name
-        id: top_module
-        run: |
-          echo TOP_MODULE=`yq '.project.top_module' info.yaml` | tee $GITHUB_OUTPUT
-
       - name: Create and publish the GDS artifact
         uses: TinyTapeout/tt-gds-action/custom_gds@ttsky27a
         with:
-          top_module: ${{ steps.top_module.outputs.TOP_MODULE }}
-          gds_path: gds/${{ steps.top_module.outputs.TOP_MODULE }}.gds
-          lef_path: lef/${{ steps.top_module.outputs.TOP_MODULE }}.lef
+          top_module: tt_um_revoeda_ring5
+          gds_path: gds/tt_um_revoeda_ring5.gds
+          lef_path: lef/tt_um_revoeda_ring5.lef
           verilog_path: src/project.v
           pdk: sky130A
 
