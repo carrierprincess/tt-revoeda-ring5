@@ -14,8 +14,9 @@ about 0.3 ns at the typical corner, which puts `uo[0]` near 3 MHz.
 A fifth inverter outside the loop drives `ua[0]`. It is too small to move the analog pad at
 the ring's speed, so only a small swing is expected there; `uo[0]` is the output to measure.
 
-The oscillator and the divider were drawn and compared with their schematics, and the tile
-was checked against the design rules and written out as this project, in
+The oscillator was drawn by hand. The divider was placed in rows and routed from its
+schematic by the tool. Both were compared with their schematics, and the tile was checked
+against the design rules and written out as this project, in
 [RevoEDA](https://github.com/carrierprincess/revolution-eda). It is a test of that flow.
 
 ## How to test
